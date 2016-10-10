@@ -36,7 +36,7 @@
 
   Next, select your branch, and submit it against **develop** branch.
 
-  One of the github maintainers (@codeluggage or @distalx) will look over your pull request and accept it.
+  One of the github maintainers (@mordka @codeluggage or @distalx) will look over your pull request and accept it.
 
 
 
