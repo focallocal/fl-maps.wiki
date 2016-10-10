@@ -3,8 +3,9 @@
 2. Say hello on the [#meteor-maps channel in the Slack](https://focallocal.slack.com). One of us will add you as a collaborator to the repo, so that you'll be able to commit and push/pull to the app!
 3. [Install Meteor](https://www.meteor.com/install) and Node: [docs.npmjs.com/cli/install](https://docs.npmjs.com/cli/install) if you don't already have them installed.
 4. Clone this repo to your computer by typing in the command line: `git clone git@github.com:focallocal/fl-maps.git`
-5. Type `meteor --settings settings.json` in your terminal to start up the app in your browser (`localhost:3000`).
-6. Look at some of the [open issues](https://github.com/focallocal/fl-maps/issues) and identify one that sparks your interest. If you have any questions about it, you can leave a comment in there, or ask in the [#meteor-maps Slack channel](https://focallocal.slack.com/messages/meteor-maps/).
+5. Install npm packages `meteor npm install`.
+6. Type `meteor --settings settings.json` in your terminal to start up the app in your browser (`localhost:3000`).
+7. Look at some of the [open issues](https://github.com/focallocal/fl-maps/issues) and identify one that sparks your interest. If you have any questions about it, you can leave a comment in there, or ask in the [#meteor-maps Slack channel](https://focallocal.slack.com/messages/meteor-maps/).
 
 ###How to work with branches.
 1. Type `git branch -a` to see a list of all the branches besides `master`, the default branch you're in.
