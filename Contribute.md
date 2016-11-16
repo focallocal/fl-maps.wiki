@@ -4,8 +4,12 @@
 3. [Install Meteor](https://www.meteor.com/install) and Node: [docs.npmjs.com/cli/install](https://docs.npmjs.com/cli/install) if you don't already have them installed.
 4. Clone this repo to your computer by typing in the command line: `git clone git@github.com:focallocal/fl-maps.git`
 5. Install npm packages `meteor npm install`.
-6. Type `meteor --settings settings.json` in your terminal to start up the app in your browser (`localhost:3000`).
-7. Look at some of the [open issues](https://github.com/focallocal/fl-maps/issues) and identify one that sparks your interest. If you have any questions about it, you can leave a comment in there, or ask in the [#meteor-maps Slack channel](https://focallocal.slack.com/messages/meteor-maps/).
+6. settings.json is needed to start meteor for local development.  it is not committed to the repo via a entry in .gitignore  - use this gist to create the a local file in the project root [settings.json](https://gist.github.com/maypo/59c86eb8e05630d16a667d1f95a9a93e)  
+7. Type `meteor --settings settings.json` in your terminal to start up the app in your browser (`localhost:3000`).
+8. Look at some of the [open issues](https://github.com/focallocal/fl-maps/issues) and identify one that sparks your interest. If you have any questions about it, you can leave a comment in there, or ask in the [#meteor-maps Slack channel](https://focallocal.slack.com/messages/meteor-maps/).
+
+###What to work on
+The current milestone is:  Brighter Tomorrow Map - look to close these issues before we work on the next group of functionality.  feel free to ask any/all development related question to the [#dev2dev slack channel](https://focallocal.slack.com/archives/dev2dev) - you'll find another developer that will be happy to assist.  remember, we are mostly in different timezones; answers will likely have delayed responses.  don't be shy
 
 ###How to work with branches.
 1. Type `git branch -a` to see a list of all the branches besides `master`, the default branch you're in.
